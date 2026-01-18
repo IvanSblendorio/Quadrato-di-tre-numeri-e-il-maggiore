@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Quadrato e Maggiore</title>
+</head>
+<body>
+
+    <h2>Inserisci tre numeri</h2>
+
+    <input type="number" id="n1" placeholder="Primo numero"><br><br>
+    <input type="number" id="n2" placeholder="Secondo numero"><br><br>
+    <input type="number" id="n3" placeholder="Terzo numero"><br><br>
+
+    <button onclick="calcola()">Calcola</button>
+
+    <h3>Risultati:</h3>
+    <p id="risultato"></p>
+
+    <script>
+        function calcola() {
+            let n1 = Number(document.getElementById("n1").value);
+            let n2 = Number(document.getElementById("n2").value);
+            let n3 = Number(document.getElementById("n3").value);
+
+            let q1 = n1 * n1;
+            let q2 = n2 * n2;
+            let q3 = n3 * n3;
+
+            let maggiore = Math.max(n1, n2, n3);
+
+            document.getElementById("risultato").innerHTML =
+                "Quadrato del primo numero: " + q1 + "<br>" +
+                "Quadrato del secondo numero: " + q2 + "<br>" +
+                "Quadrato del terzo numero: " + q3 + "<br><br>" +
+                "Il numero maggiore è: " + maggiore;
+        }
+    </script>
+
+</body>
+</html>
